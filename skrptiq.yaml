@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "24d15030-47f6-4d62-97ca-e0392e11c310"
+id: "70a4b1bb-e82e-42eb-946c-62f80ac55d30"
 name: "note-taking"
 display_name: "Note-Taking"
 description: "Transforms lecture content and readings into structured, retrievable notes"
-version: "1.0.0"
+version: "1.0.1"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
