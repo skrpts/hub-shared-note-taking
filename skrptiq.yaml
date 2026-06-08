@@ -3,7 +3,7 @@ id: "70a4b1bb-e82e-42eb-946c-62f80ac55d30"
 name: "note-taking"
 display_name: "Note-Taking"
 description: "Transforms lecture content and readings into structured, retrievable notes"
-version: "1.0.1"
+version: "1.0.2"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -14,6 +14,8 @@ category: "shared"
 tags:
   - "shared"
   - "skill"
+dependencies: []
+
 contents:
   skills: 1
   prompts: 0
