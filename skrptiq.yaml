@@ -3,7 +3,7 @@ id: "70a4b1bb-e82e-42eb-946c-62f80ac55d30"
 name: "note-taking"
 display_name: "Note-Taking"
 description: "Transforms lecture content and readings into structured, retrievable notes"
-version: "1.0.2"
+version: "1.0.3"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -25,3 +25,17 @@ contents:
   documents: 0
   assets: 0
   total: 1
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-16T14:50:05.229Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: []
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/note-taking/security"
